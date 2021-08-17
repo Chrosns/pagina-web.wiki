@@ -2,7 +2,7 @@ Dado que es una pagina simple en HTML no necesitas servidor, si quieres hacer do
 
 Dicho eso, python tiene un buen servidor integrado. Si te vas en la consola o terminal a tu proyecto y tecleas el siguiente comando:
 
-```sh
+```ssh
 $ phyton -m SimpleHTTPServer 8000
 ```
 
